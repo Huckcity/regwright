@@ -4,23 +4,26 @@
 
 - **Website & browser playground:** https://regwright.com
 - **Judged evidence:** https://regwright.com/evidence
-- **Command compatibility (501 commands):** https://regwright.com/compatibility
+- **Command compatibility (508 commands):** https://regwright.com/compatibility
 - **Pricing & licences:** https://regwright.com/pricing
 - **GitHub Action:** https://github.com/Huckcity/regwright-action
 - **Jupyter kernel:** `pip install regwright-kernel`
 
-## Verified benchmarks (`v0.1.0`)
+## Verified benchmarks (`v0.1.1`)
 
 Every number below comes from a full release-build judge run comparing Regwright against Stata 19's published manual output, ReadStat (`pyreadstat`), and published Harvard Dataverse replication logs:
 
-| Benchmark | Result (`v0.1.0`) |
+| Benchmark | Result (`v0.1.1`) |
 |---|---|
-| Stata manual printed examples (token-for-token) | **6,573 / 14,192 (46.3%)** (`[R]` 53.4%, `[D]` 56.6%, `[P]+[U]` 47.6%, `[FN]` 158/168 worked examples) |
-| Stata manual silent commands | **5,578 / 11,288** |
-| `.dta` dataset parity vs ReadStat | **794 / 794** (779 byte-identical + 15 ReadStat-side truncation/padding differences, 0 mismatches) |
-| Harvard Dataverse replication packages | **21 / 267** packages reproduced (≥95% of authors' numbers in order), **143 / 480** runs completed, **31.7%** mean share of authors' numbers matched |
-| Implemented commands | **501** (447 registered + 54 language commands) |
+| Stata manual printed examples (token-for-token) | **6,629 / 14,192 (46.7%)** (`[R]` 53.4%, `[D]` 56.6%, `[P]+[U]` 52.9%, `[FN]` 158/168 worked examples) |
+| Stata manual silent commands | **5,603 / 11,288** |
+| `.dta` dataset parity vs ReadStat | **811 / 811** (796 byte-identical + 15 ReadStat-side truncation/padding differences, 0 mismatches) |
+| Harvard Dataverse replication packages (`v0.1.0`, 1 Dec 2026) | **21 / 267** packages reproduced (≥95% of authors' numbers in order), **143 / 480** runs completed, **31.7%** mean share of authors' numbers matched |
+| Same test, later 142-package sample | `v0.1.1`: **24** packages reproduced, **40.7%** of authors' numbers. `v0.1.0` on that sample: 19 and 37.1% |
+| Implemented commands | **508** (454 registered + 54 language commands) |
 | Timeouts | **0** |
+
+> **Used v0.1.0 for robust or clustered standard errors?** Some commands ignored the option. See [what to run again](https://regwright.com/evidence/#corrections).
 
 ## Install
 
